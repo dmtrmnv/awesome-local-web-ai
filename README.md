@@ -142,6 +142,7 @@ No model download, no framework — just call browser APIs. This is the zero-con
 - [DuckDB WASM](https://duckdb.org/docs/current/clients/wasm/overview.html) – DuckDB compiled to WASM for in-browser SQL analytics. No server needed.
 - [DuckDB VSS Extension](https://duckdb.org/2024/05/03/vector-similarity-search-vss.html) – Vector Similarity Search with HNSW indexing, running in-browser via DuckDB WASM. Combined with embedding models from Transformers.js, enables fully client-side RAG pipelines.
 - [Transformers.js Embeddings](https://huggingface.co/docs/transformers.js) – Generate text embeddings client-side for vector search and semantic similarity.
+- [Qilivo Local Semantic Search](https://qilivo.com/en/ai/embedding-search/) – Search English passages with MiniLM in the browser and open a match in its original context.
 
 ## 🤖 Agents & Tool Use
 
