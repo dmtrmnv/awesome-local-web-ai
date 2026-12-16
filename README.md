@@ -166,6 +166,7 @@ No model download, no framework — just call browser APIs. This is the zero-con
 - [MLC LLM Compiler](https://github.com/mlc-ai/mlc-llm) – Compile models to MLC format for `WebLLM`.
 - [llama.cpp GGUF Tools](https://github.com/ggerganov/llama.cpp) – Quantize, split, and validate GGUF files.
 - [LiteRT Converter](https://ai.google.dev/edge/litert) – Convert and optimize models for LiteRT.js browser deployment.
+- [Unique Interface static export](https://github.com/uniqueopensource/unique-interface#build-a-hugging-face-static-space-with-your-model) – Exports a standalone chat page for compatible ONNX models. Inference runs in the browser via Transformers.js and WASM after the first model download; this export does not call a Python server.
 
 ## 🌐 Demos & Examples
 
