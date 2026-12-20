@@ -95,6 +95,7 @@
 
 ### Speech Enhancement
 - [QuietTake Noise Remover](https://noiseremover.site/) – Free browser-local speech noise reduction using RNNoise/WASM, with original/cleaned playback and 48 kHz 16-bit WAV export. Each file must be 50 MB or smaller and five minutes or shorter; input decoding depends on browser codecs. No account or audio upload is required.
+- [ToolDrawer Audio Enhancer](https://tooldrawer.app/remove-background-noise) – Reduces steady background noise in speech with RNNoise in the browser. Compare the original and cleaned audio, save a mono WAV or transcribe the cleaned recording locally. Supports clips up to 10 minutes.
 
 ### Voice Assistants
 - Combine Whisper WebGPU + LLM (via WebLLM/Transformers.js) + Kokoro TTS for a complete voice assistant pipeline running entirely client-side.
