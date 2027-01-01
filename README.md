@@ -89,6 +89,7 @@
 - [Whisper WebGPU](https://huggingface.co/spaces/Xenova/realtime-whisper-webgpu) – Real-time Whisper with WebGPU acceleration for near-instant transcription.
 - [WebGPU Studio](https://github.com/jakerains/webgpustudio) – Full studio interface for real-time speech-to-text powered by Whisper with WebGPU acceleration.
 - [TranscribeFile](https://transcribefile.com/) – Free audio and video transcription with Whisper via Transformers.js, WebGPU first with a WASM fallback. Exports TXT, DOCX, SRT and VTT and can translate speech to English. Files are never uploaded.
+- [TryASR](https://tryasr.com/) – Run TinyASR and Whisper Tiny on the same 19-second clip in the browser. Replay differences, edit a caption and export SRT or VTT. Single-clip use is free without an account.
 
 ### Text-to-Speech (TTS)
 - [Kokoro TTS WebGPU](https://huggingface.co/spaces/webml-community/kokoro-webgpu) – Kokoro (82M parameter) TTS model running locally in browser via WebGPU. ~1 second for 10 seconds of speech.
